@@ -55,6 +55,29 @@ export const projectTabs = {
 
     {
       id: 3,
+      title: "WisperFlow Application - (Voice To Text)",
+      role: "Full Stack Developer",
+
+      image: "/wisperFlow.png",
+
+      description: `🎙️ Speak. Watch it appear. Done.I built WisperFlowPaper, a voice-dictation app that turns your speech into text on a clean, paper-style editor.`,
+
+
+      features: [
+        "Shows your words live as you speak",
+        "Supports English, Hindi and Marathi",
+        "Can write Hindi and Marathi in English letters",
+        "Saves your documents right in your browser",
+      ],
+
+      tech: ["Angular", "TypeScript", "Express", "Groq Whisper"],
+
+      github: "https://github.com/pPande199803/wisperFlow_paper",
+      live: "",
+    },
+
+    {
+      id: 4,
       title: "Medical Store",
       role: "Full Stack Developer",
       image: "/medical-store.png",
@@ -84,7 +107,7 @@ export const projectTabs = {
     },
 
     {
-      id: 4,
+      id: 5,
       title: "Database Backup Manager",
       role: "Full Stack Developer",
 
